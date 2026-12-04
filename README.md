@@ -4,6 +4,20 @@
 
 </div>---
 
+◈ DEVELOPER PROFILE
+
+<div align="center">AMBUJ GUPTA
+
+AI-Powered Developer | Android & Web Development | UI/UX | AI Content Creator
+
+📍 Kanpur, India 🇮🇳
+
+🏢 Creator of Silicon Factory
+
+🌐 Portfolio — Coming Soon
+
+</div>
+
 ◈ 01 / INTRODUCTION
 
 Hey, I'm Ambuj Gupta.
